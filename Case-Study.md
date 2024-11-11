@@ -1,12 +1,15 @@
 # Case study links
 
 ## Breakout Session #1 Pre-session downloads
-[https://lib.accelebrate.com/202411_DBC/setup/breakout/01-XbhYue/Breakout01-Pre.zip](https://lib.accelebrate.com/202411_DBC/setup/breakout/01-XbhYue/Breakout01-Pre.zip) 
-[https://lib.accelebrate.com/202411_DBC/setup/breakout/01-XbhYue/Breakout01-Pre_Batchfile.bat](https://lib.accelebrate.com/202411_DBC/setup/breakout/01-XbhYue/Breakout01-Pre_Batchfile.bat) 
-[https://lib.accelebrate.com/202411_DBC/setup/breakout/01-XbhYue/Breakout%201%20Student%20Guide.pdf](https://lib.accelebrate.com/202411_DBC/setup/breakout/01-XbhYue/Breakout%201%20Student%20Guide.pdf)
+https://lib.accelebrate.com/202411_DBC/setup/breakout/01-XbhYue/Breakout01-Pre.zip 
+https://lib.accelebrate.com/202411_DBC/setup/breakout/01-XbhYue/Breakout01-Pre_Batchfile.bat 
+https://lib.accelebrate.com/202411_DBC/setup/breakout/01-XbhYue/Breakout%201%20Student%20Guide.pdf 
+
 
 ## Breakout Session #2 Pre-session downloads
 
+https://lib.accelebrate.com/202411_DBC/setup/breakout/02-mpF4RF/Breakout02-Pre.zip 
+https://lib.accelebrate.com/202411_DBC/setup/breakout/02-mpF4RF/Breakout02-Pre_Batchfile.bat 
 
 
 Code:  ALTER AUTHORIZATION ON DATABASE::BankCaseStudy TO sa;
